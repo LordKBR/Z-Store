@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "store": "Z Store",
+  "release": "v1.0.0",
+  "updatedAt": "2026-12-26T13:00:37Z",
+  "apps": [
+    {
+      "id": "chatbu",
+      "name": "Chatbu",
+      "version": "2.5.5",
+      "fileName": "Chatbu-2.5.5.apk",
+      "sizeBytes": 17699776,
+      "sha256": "7eeb250fc631010b03461f0dacd269237f1ec09b49b8a047a4da018f827a96c3",
+      "downloadUrl": "https://github.com/LordKBR/Z-Store/releases/download/v1.0.0/Chatbu-2.5.5.apk"
+    },
+    {
+      "id": "z-music",
+      "name": "Z Music",
+      "version": "18.0.0",
+      "fileName": "Z.-.Music-18.0.0.apk",
+      "sizeBytes": 220393354,
+      "sha256": "fe3482458b38b13f23fcb954e1b708db48f711a1b7d037f072496eecaa679151",
+      "downloadUrl": "https://github.com/LordKBR/Z-Store/releases/download/v1.0.0/Z.-.Music-18.0.0.apk"
+    },
+    {
+      "id": "z-filmes",
+      "name": "Z FILMES",
+      "version": "1.8.3",
+      "fileName": "Z.FILMES-1.8.3.apk",
+      "sizeBytes": 16299565,
+      "sha256": "66f0fda0c58e7c0a2d13a2220cb19ad7ad49653bb2cec8f634aedef4d036ea3b",
+      "downloadUrl": "https://github.com/LordKBR/Z-Store/releases/download/v1.0.0/Z.FILMES-1.8.3.apk"
+    }
+  ]
+}
